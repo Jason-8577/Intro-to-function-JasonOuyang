@@ -37,8 +37,8 @@ def rectangle():
 rectangle()
 def triangle(x):
     t.forward(x)
-    t.left(60)
+    t.left(120)
     t.forward(x)
-    t.left(60)
+    t.left(120)
     t.forward(x)
 triangle(90)
