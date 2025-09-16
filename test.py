@@ -1,5 +1,7 @@
 import turtle
 from turtle import *
+
+from app import square
 t = Turtle()
 t.shape('turtle')
 """ def square(x):
@@ -57,12 +59,25 @@ triangle(90) """
         t.right(5)
     square(200)
     t.speed(100) """
-sidelength = 100
-rotate = 90
-def square (x,y):
-    for i in range(4):
-        print(i)
-    t.forward(x)
-    t.left(y)
 
-   
+""" sidelength = 100
+rotate = 90
+def square(x,y):
+    for i in range(4):
+        t.forward(x)
+        t.left(y)
+square(100,90) """
+
+def doubleSquares(iRange):
+    length = 25
+    for i in range(iRange):
+        square(length, 90)
+        length = length * 2
+doubleSquares(5)
+
+""" def addSquares(iRange):
+    length = 25
+    for i in range(iRange):
+        square(length, 90)
+        length += 25
+addSquares(5) """
