@@ -71,7 +71,7 @@ square(100,90) """
 def doubleSquares(iRange):
     length = 25
     for i in range(iRange):
-        square(length, 90)
+        square(length, 144)
         length = length * 2
 doubleSquares(5)
 
